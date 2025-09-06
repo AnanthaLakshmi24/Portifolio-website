@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anantha - Portfolio</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body data-theme="dark">
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner">
+            <div class="double-bounce1"></div>
+            <div class="double-bounce2"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <span class="gradient-text">Anantha</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="display-1 fw-bold mb-3">
+                            Hi, I'm <span class="gradient-text">Durga Anantha Lakshmi</span>
+                        </h1>
+                        <div class="typing-container">
+                            <h2 class="h3 mb-4">
+                                I'm a <span id="typed-text" class="gradient-text"></span><span class="cursor">|</span>
+                            </h2>
+                        </div>
+                        <p class="lead mb-4">Aspiring Web Developer | Problem Solver | Tech Enthusiast</p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-gradient btn-lg me-3">
+                                <i class="bi bi-code-slash me-2"></i>View My Work
+                            </a>
+                            <a href="#contact" class="btn btn-outline-light btn-lg">
+                                <i class="bi bi-envelope me-2"></i>Contact Me
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="hero-image">
+                        <div class="floating-card">
+                            <i class="fab fa-html5 text-orange"></i>
+                        </div>
+                        <div class="floating-card" style="animation-delay: 1s;">
+                            <i class="fab fa-css3-alt text-blue"></i>
+                        </div>
+                        <div class="floating-card" style="animation-delay: 2s;">
+                            <i class="fab fa-js-square text-yellow"></i>
+                        </div>
+                        <div class="floating-card" style="animation-delay: 3s;">
+                            <i class="fab fa-python text-green"></i>
+                        </div>
+                        <div class="floating-card" style="animation-delay: 3s;">
+                            <i class="fa-brands fa-java text-light"></i>
+                        </div>
+                        <div class="floating-card" style="animation-delay: 3s;">
+                            <i class="fa-brands fa-bootstrap text-purple"></i>
+                        </div>
+                        <div class="floating-card" style="animation-delay: 3s;">
+                            <i class="fa-brands fa-react text-skyblue"></i>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-4 text-center mb-4">
+                    <div class="profile-img-container">
+                        <img src="images/myimg4.jpg"  
+                             alt="Profile" class="profile-img" loading="lazy">>
+                        <div class="profile-ring"></div>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="about-content">
+                        <h3 class="mb-4">Hello! I'm Durga Anantha Lakshmi</h3>
+                        <p class="mb-4">
+                            I'm a passionate Electronics and Communication Engineering student with a love for creating innovative solutions through code. 
+                            My journey in technology started with curiosity and has evolved into a deep commitment to building 
+                            meaningful digital experiences.
+                        </p>
+                        <p class="mb-4">
+                            When I'm not coding, you'll find me solving algorithmic problems, contributing to open-source projects, 
+                            or exploring the latest tech trends. I believe in continuous learning and pushing the boundaries of 
+                            what's possible with technology.
+                        </p>
+                        
+                        <!-- Journey Timeline -->
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h5>Student</h5>
+                                    <p>Started my journey in computer science</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h5>Problem Solver</h5>
+                                    <p>Developed analytical thinking through competitive programming</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h5>Developer</h5>
+                                    <p>Building real-world applications and contributing to open source</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 bg-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Skills & Technologies</h2>
+                    <div class="section-divider"></div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>HTML5</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress mb-3">
+                            <div class="progress-bar bg-gradient-orange" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>CSS3</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress mb-3">
+                            <div class="progress-bar bg-gradient-blue" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>JavaScript</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress mb-3">
+                            <div class="progress-bar bg-gradient-yellow" data-width="80"></div>
+                        </div>
+                    </div>
+                     <div class="skill-item">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>React</span>
+                            <span>15%</span>
+                        </div>
+                        <div class="progress mb-3">
+                            <div class="progress-bar bg-gradient-cyan" data-width="70"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Python</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress mb-3">
+                            <div class="progress-bar bg-gradient-green" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>C++</span>
+                            <span>65%</span>
+                        </div>
+                        <div class="progress mb-3">
+                            <div class="progress-bar bg-gradient-purple" data-width="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>C</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress mb-3">
+                            <div class="progress-bar bg-gradient-cyan" data-width="70"></div>
+                        </div>
+                    </div>
+                     <div class="skill-item">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Java</span>
+                            <span>50%</span>
+                        </div>
+                        <div class="progress mb-3">
+                            <div class="progress-bar bg-gradient-cyan" data-width="70"></div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <!-- Skill Icons -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="skill-icons">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-bootstrap"></i>
+                            <span>Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">My Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="images/sports1.jpg"
+                                 alt="E-commerce Website" class="w-100" loading="lazy">>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="btn btn-sm btn-outline-light me-2">
+                                        <i class="bi bi-github"></i> Code
+                                    </a>
+                                    <a href="#" class="btn btn-sm btn-gradient">
+                                        <i class="bi bi-eye"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h5>College Sports Website</h5>
+                            <p>A full-stack College Sports Website called KridaVerse,A dynamic-width portal for university sports — event registration, live match updates, and immersive video-background design built with modern web tech.Built with HTML, CSS, JavaScript and Python backend.</p>
+                            <div class="project-tech">
+                                <span class="badge bg-orange">HTML</span>
+                                <span class="badge bg-blue">CSS</span>
+                                <span class="badge bg-yellow">JavaScript</span>
+                                <span class="badge bg-cyan">LocalStorage</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="images/Gemini_Generated_Image_ea68h8ea68h8ea68.png "
+                                 alt="Weather App" class="w-100" loading="lazy">>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="btn btn-sm btn-outline-light me-2">
+                                        <i class="bi bi-github"></i> Code
+                                    </a>
+                                    <a href="#" class="btn btn-sm btn-gradient">
+                                        <i class="bi bi-eye"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h5>ClearifyMe</h5>
+                            <p>A Static Website called ClearifyMe — a simple and clean platform where students post doubts and faculty respond through posts.Build with HTML, CSS.</p>
+                            <div class="project-tech">
+                                <span class="badge bg-orange">HTML</span>
+                                <span class="badge bg-blue">CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="images/quiz_app.png" 
+                                 alt="Task Manager" class="w-100" loading="lazy">>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="btn btn-sm btn-outline-light me-2">
+                                        <i class="bi bi-github"></i> Code
+                                    </a>
+                                    <a href="#" class="btn btn-sm btn-gradient">
+                                        <i class="bi bi-eye"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h5>Quiz Game</h5>
+                            <p>A fun and interactive quiz game built with HTML, CSS, and JavaScript.</p>
+                            <div class="project-tech">
+                                <span class="badge bg-orange">HTML</span>
+                                <span class="badge bg-blue">CSS</span>
+                                <span class="badge bg-yellow">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-5 bg-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Achievements & Profiles</h2>
+                    <div class="section-divider"></div>
+                </div>
+            </div>
+            <div class="row mb-5">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="achievement-card text-center">
+                        <div class="achievement-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="achievement-number" data-target="1000+">0</div>
+                        <p>Problems Solved</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="achievement-card text-center">
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="achievement-number" data-target="20">0</div>
+                        <p>Contests Participated</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="achievement-card text-center">
+                        <div class="achievement-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="achievement-number" data-target="1600+">0</div>
+                        <p>GitHub Contributions</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="achievement-card text-center">
+                        <div class="achievement-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="achievement-number" data-target="10+">0</div>
+                        <p>Certifications Earned</p>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- Coding Profiles -->
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h4 class="mb-4">Find me on</h4>
+                    <div class="coding-profiles">
+                        <a href="https://github.com/AnanthaLakshmi24" class="profile-link" data-bs-toggle="tooltip" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.codechef.com/users/anantha24" class="profile-link" data-bs-toggle="tooltip" title="CodeChef">
+                            <i class="fas fa-utensils"></i>
+                        </a>
+                        <a href="https://leetcode.com/u/DurgaAnanthaLakshmi/" class="profile-link" data-bs-toggle="tooltip" title="LeetCode">
+                            <i class="fas fa-code"></i>
+                        </a>
+                        <a href="https://www.hackerrank.com/profile/durgaananthalak1" class="profile-link" data-bs-toggle="tooltip" title="HackerRank">
+                            <i class="fab fa-hackerrank"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/anantha-g-6b5075291/" class="profile-link" data-bs-toggle="tooltip" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-divider"></div>
+                    <p class="lead">Let's work together on something amazing!</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="contact-form-container">
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Name</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="subject">
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-gradient btn-lg">
+                                    <i class="bi bi-send me-2"></i>Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Social Links -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <div class="social-links">
+                        <a href="durgaananthalakshmigollavilli@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/anantha-g-6b5075291/" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/AnanthaLakshmi24" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">&copy; 2025 Durga Anantha Lakshmi.All Rights Reserved</p> 
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-gradient rounded-circle">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
